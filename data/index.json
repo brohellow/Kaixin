@@ -254,7 +254,7 @@
   "models/policy-v0/examples.jsonl": "ef9a486b175af65ce687ce274b4170de61cf002e1d2791c3a7aaf066ae6a154b",
   "models/policy-v0/policy.json": "01dca785ca3dfcf347f68283f3cb5a54e8b1170dc59e7b817f1e9d2066d92924",
   "scripts/human_demos.py": "df36caad6ec4534bc7abadc046e555121e92fa3bcb262877fb31057fee9efcdc",
-  "scripts/kaixin_sync.py": "14c7fd8cb910a44cde9e15f1ade6851e51116347bc56b74e77091ab145959913",
+  "scripts/kaixin_sync.py": "3adea02bad5c9bf93f4d3209137a5e67b4b1a4e8bf5abe3f7d685b826d1e76a0",
   "scripts/mc_basics.py": "0e92e7653aded9786df71dc02c0ef32906cc54c7fb22653a3d808223042603b3",
   "scripts/mc_replay.py": "a4df63a808a74635868bcfa9f7b0d3b92cc486f6c73b733d60eba620da0359ef",
   "scripts/mc_review.py": "70311352bc762360529d63b9db7b4c8ec4efff03e97bb18a9dc094cfe0b214eb",

@@ -83,7 +83,7 @@ def sync(kind=None,folder=None):
         listing=ROOT/'.git/kaixin-files'
         listing.write_bytes(b''.join(n.encode()+b'\0' for n in sorted(paths)))
         git('add','--pathspec-from-file=.git/kaixin-files','--pathspec-file-nul')
-        tags=set(git('tag','-l'))
+        tags=set(git('tag','-l').splitlines())
         pending=[f.parent.name for f in (ROOT/'models/history').glob('train-*/manifest.json') if f.parent.name not in tags]
         if git('diff','--cached','--name-only'):git('commit','-qm','Kaixin · '+(', '.join(pending) or '更新训练资料和索引'))
         for t in pending:git('tag',t)
