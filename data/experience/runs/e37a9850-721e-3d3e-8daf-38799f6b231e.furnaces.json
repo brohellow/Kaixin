@@ -1,0 +1,11 @@
+[
+  {
+    "dimension": "minecraft:overworld",
+    "point": {
+      "x": 73,
+      "y": 123,
+      "z": -16
+    },
+    "facing": "south"
+  }
+]

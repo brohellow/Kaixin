@@ -1,0 +1,1 @@
+{"scene":"7d241d88-07f1-3e49-955b-f08ed977ae14","case":"A01","time":"2026-12-26T12:23:16.673261900Z","model":"qwen3:8b","version":"0.7.2","verdict":"pass","elapsedMs":15007,"calls":6,"tries":4,"assistantTicks":{"worstMicros":26530,"above2ms":5,"ticks":299},"got":4,"nodes":10,"stuck":0,"file":"1798287781664-78718659-92fe-460b-b79c-2cf72883c667.jsonl"}

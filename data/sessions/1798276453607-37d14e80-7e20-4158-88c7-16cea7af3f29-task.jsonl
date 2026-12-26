@@ -1,0 +1,6 @@
+{"model":"deepseek-flash","step":0,"age":0,"detail":"从零做石镐并装备到第2格","type":"task","time":"2026-12-26T09:14:13.608319Z"}
+{"model":"deepseek-flash","step":0,"age":0,"detail":"","type":"request","time":"2026-12-26T09:14:13.615293800Z"}
+{"model":"deepseek-flash","step":0,"age":1,"detail":[{"op":"equip","item":"stone_pickaxe","n":2,"x":0,"y":0,"z":0}],"type":"plan","time":"2026-12-26T09:14:18.222477300Z"}
+{"model":"deepseek-flash","step":0,"age":2,"detail":{"op":"equip","item":"stone_pickaxe","n":2,"x":0,"y":0,"z":0},"type":"start","time":"2026-12-26T09:14:18.267175600Z"}
+{"model":"deepseek-flash","step":0,"age":7,"detail":"已装备到第 2 格","type":"result","time":"2026-12-26T09:14:18.515797700Z"}
+{"model":"deepseek-flash","step":1,"age":7,"detail":"任务完成 · 已装备到第 2 格","type":"stop","time":"2026-12-26T09:14:18.516839300Z"}

@@ -1,0 +1,619 @@
+[
+  {
+    "start": 412,
+    "end": 499,
+    "before": {
+      "birch_log": 4
+    },
+    "after": {
+      "birch_planks": 12,
+      "crafting_table": 1
+    },
+    "net_gain": {
+      "birch_planks": 12,
+      "crafting_table": 1
+    },
+    "previews": [
+      {
+        "output": "birch_planks*4",
+        "grid": [
+          "",
+          "birch_log*4",
+          "",
+          ""
+        ]
+      },
+      {
+        "output": "crafting_table*1",
+        "grid": [
+          "birch_planks*3",
+          "birch_planks*3",
+          "birch_planks*3",
+          "birch_planks*3"
+        ]
+      }
+    ]
+  },
+  {
+    "start": 864,
+    "end": 882,
+    "before": {
+      "birch_log": 4,
+      "birch_planks": 12,
+      "crafting_table": 1
+    },
+    "after": {
+      "birch_planks": 28,
+      "crafting_table": 1
+    },
+    "net_gain": {
+      "birch_planks": 16
+    },
+    "previews": [
+      {
+        "output": "birch_planks*4",
+        "grid": [
+          "",
+          "",
+          "",
+          "birch_log*4"
+        ]
+      }
+    ]
+  },
+  {
+    "start": 932,
+    "end": 1032,
+    "before": {
+      "birch_planks": 28
+    },
+    "after": {
+      "birch_planks": 23,
+      "stick": 2,
+      "wooden_pickaxe": 1
+    },
+    "net_gain": {
+      "stick": 2,
+      "wooden_pickaxe": 1
+    },
+    "previews": [
+      {
+        "output": "stick*4",
+        "grid": [
+          "",
+          "",
+          "",
+          "",
+          "birch_planks*1",
+          "",
+          "",
+          "birch_planks*1",
+          ""
+        ]
+      },
+      {
+        "output": "wooden_pickaxe*1",
+        "grid": [
+          "birch_planks*8",
+          "birch_planks*8",
+          "birch_planks*8",
+          "",
+          "stick*1",
+          "",
+          "",
+          "stick*1",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "start": 1496,
+    "end": 1640,
+    "before": {
+      "birch_planks": 23,
+      "cobblestone": 6,
+      "dirt": 7,
+      "stick": 2,
+      "wooden_pickaxe": 1
+    },
+    "after": {
+      "birch_planks": 21,
+      "dirt": 7,
+      "stone_axe": 1,
+      "stone_pickaxe": 1,
+      "wooden_pickaxe": 1
+    },
+    "net_gain": {
+      "stone_axe": 1,
+      "stone_pickaxe": 1
+    },
+    "previews": [
+      {
+        "output": "stone_axe*1",
+        "grid": [
+          "cobblestone*1",
+          "cobblestone*1",
+          "",
+          "",
+          "stick*2",
+          "",
+          "",
+          "stick*2",
+          ""
+        ]
+      },
+      {
+        "output": "stone_pickaxe*1",
+        "grid": [
+          "cobblestone*1",
+          "cobblestone*1",
+          "cobblestone*1",
+          "",
+          "stick*2",
+          "",
+          "",
+          "stick*2",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "start": 8340,
+    "end": 8396,
+    "before": {
+      "beef": 13,
+      "birch_log": 44,
+      "birch_planks": 21,
+      "black_wool": 1,
+      "bone_meal": 1,
+      "brown_wool": 2,
+      "cobblestone": 17,
+      "dirt": 41,
+      "leather": 5,
+      "light_gray_wool": 2,
+      "mutton": 13,
+      "porkchop": 11,
+      "salmon": 12,
+      "stick": 2,
+      "stone_axe": 1,
+      "stone_pickaxe": 1,
+      "wheat_seeds": 2,
+      "white_wool": 4,
+      "wooden_pickaxe": 1
+    },
+    "after": {
+      "beef": 13,
+      "birch_log": 44,
+      "birch_planks": 21,
+      "black_wool": 1,
+      "bone_meal": 1,
+      "brown_wool": 2,
+      "cobblestone": 1,
+      "dirt": 41,
+      "furnace": 2,
+      "leather": 5,
+      "light_gray_wool": 2,
+      "mutton": 13,
+      "porkchop": 11,
+      "salmon": 12,
+      "stick": 2,
+      "stone_axe": 1,
+      "stone_pickaxe": 1,
+      "wheat_seeds": 2,
+      "white_wool": 4,
+      "wooden_pickaxe": 1
+    },
+    "net_gain": {
+      "furnace": 2
+    },
+    "previews": [
+      {
+        "output": "furnace*1",
+        "grid": [
+          "cobblestone*2",
+          "cobblestone*2",
+          "cobblestone*2",
+          "cobblestone*2",
+          "",
+          "cobblestone*2",
+          "cobblestone*2",
+          "cobblestone*2",
+          "cobblestone*2"
+        ]
+      }
+    ]
+  },
+  {
+    "start": 10420,
+    "end": 10491,
+    "before": {
+      "birch_planks": 14,
+      "black_wool": 1,
+      "bone_meal": 1,
+      "brown_wool": 2,
+      "cobblestone": 7,
+      "cooked_beef": 4,
+      "dirt": 43,
+      "leather": 5,
+      "light_gray_wool": 2,
+      "mutton": 13,
+      "oak_log": 18,
+      "porkchop": 11,
+      "salmon": 12,
+      "stick": 2,
+      "stone_pickaxe": 1,
+      "wheat_seeds": 2,
+      "white_wool": 4,
+      "wooden_pickaxe": 1
+    },
+    "after": {
+      "birch_planks": 14,
+      "black_wool": 1,
+      "bone_meal": 1,
+      "brown_wool": 2,
+      "cobblestone": 4,
+      "cooked_beef": 4,
+      "dirt": 43,
+      "leather": 5,
+      "light_gray_wool": 2,
+      "mutton": 13,
+      "oak_log": 18,
+      "porkchop": 11,
+      "salmon": 12,
+      "stone_axe": 1,
+      "stone_pickaxe": 1,
+      "wheat_seeds": 2,
+      "white_wool": 4,
+      "wooden_pickaxe": 1
+    },
+    "net_gain": {
+      "stone_axe": 1
+    },
+    "previews": [
+      {
+        "output": "stone_axe*1",
+        "grid": [
+          "cobblestone*1",
+          "cobblestone*3",
+          "",
+          "cobblestone*3",
+          "stick*1",
+          "",
+          "",
+          "stick*1",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "start": 11392,
+    "end": 11512,
+    "before": {
+      "birch_planks": 14,
+      "black_wool": 1,
+      "bone_meal": 1,
+      "brown_wool": 2,
+      "charcoal": 1,
+      "cobblestone": 4,
+      "cooked_beef": 12,
+      "dirt": 43,
+      "jungle_log": 5,
+      "leather": 5,
+      "light_gray_wool": 2,
+      "oak_log": 20,
+      "porkchop": 11,
+      "salmon": 12,
+      "stone_axe": 1,
+      "stone_pickaxe": 1,
+      "wheat_seeds": 2,
+      "white_wool": 4,
+      "wooden_pickaxe": 1
+    },
+    "after": {
+      "black_wool": 1,
+      "bone_meal": 1,
+      "brown_wool": 2,
+      "cobblestone": 4,
+      "cooked_beef": 12,
+      "dirt": 43,
+      "jungle_log": 5,
+      "leather": 5,
+      "light_gray_wool": 2,
+      "oak_log": 20,
+      "porkchop": 11,
+      "salmon": 12,
+      "stick": 27,
+      "stone_axe": 1,
+      "stone_pickaxe": 1,
+      "torch": 4,
+      "wheat_seeds": 2,
+      "white_wool": 4,
+      "wooden_pickaxe": 1
+    },
+    "net_gain": {
+      "stick": 27,
+      "torch": 4
+    },
+    "previews": [
+      {
+        "output": "stick*4",
+        "grid": [
+          "birch_planks*7",
+          "",
+          "birch_planks*7",
+          ""
+        ]
+      },
+      {
+        "output": "torch*4",
+        "grid": [
+          "charcoal*1",
+          "",
+          "stick*28",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "start": 13892,
+    "end": 14020,
+    "before": {
+      "andesite": 12,
+      "black_wool": 1,
+      "bone_meal": 1,
+      "brown_wool": 2,
+      "charcoal": 11,
+      "cobblestone": 84,
+      "cooked_beef": 12,
+      "cooked_mutton": 12,
+      "dirt": 43,
+      "jungle_log": 5,
+      "leather": 5,
+      "light_gray_wool": 2,
+      "oak_log": 20,
+      "porkchop": 11,
+      "salmon": 12,
+      "stick": 27,
+      "stone_axe": 1,
+      "stone_pickaxe": 1,
+      "wheat_seeds": 2,
+      "white_wool": 4,
+      "wooden_pickaxe": 1
+    },
+    "after": {
+      "andesite": 12,
+      "black_wool": 1,
+      "bone_meal": 1,
+      "brown_wool": 2,
+      "charcoal": 11,
+      "cobblestone": 84,
+      "cooked_beef": 12,
+      "cooked_mutton": 12,
+      "dirt": 43,
+      "jungle_planks": 17,
+      "leather": 5,
+      "light_gray_wool": 2,
+      "oak_log": 20,
+      "porkchop": 11,
+      "salmon": 12,
+      "stick": 27,
+      "stone_axe": 1,
+      "stone_pickaxe": 1,
+      "wheat_seeds": 2,
+      "white_bed": 1,
+      "white_wool": 1,
+      "wooden_pickaxe": 1
+    },
+    "net_gain": {
+      "jungle_planks": 17,
+      "white_bed": 1
+    },
+    "previews": [
+      {
+        "output": "jungle_planks*4",
+        "grid": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "jungle_log*5"
+        ]
+      },
+      {
+        "output": "white_bed*1",
+        "grid": [
+          "",
+          "",
+          "",
+          "white_wool*1",
+          "white_wool*1",
+          "white_wool*1",
+          "jungle_planks*1",
+          "jungle_planks*1",
+          "jungle_planks*1"
+        ]
+      }
+    ]
+  },
+  {
+    "start": 14296,
+    "end": 14369,
+    "before": {
+      "andesite": 12,
+      "black_wool": 1,
+      "bone_meal": 1,
+      "brown_wool": 2,
+      "charcoal": 6,
+      "cobblestone": 86,
+      "cooked_beef": 12,
+      "cooked_mutton": 13,
+      "dirt": 45,
+      "jungle_planks": 17,
+      "leather": 5,
+      "light_gray_wool": 2,
+      "oak_log": 20,
+      "salmon": 12,
+      "stick": 27,
+      "stone_axe": 1,
+      "stone_pickaxe": 1,
+      "wheat_seeds": 2,
+      "white_wool": 1,
+      "wooden_pickaxe": 1
+    },
+    "after": {
+      "andesite": 12,
+      "black_wool": 1,
+      "bone_meal": 1,
+      "brown_wool": 2,
+      "cobblestone": 86,
+      "cooked_beef": 12,
+      "cooked_mutton": 13,
+      "dirt": 45,
+      "jungle_planks": 17,
+      "leather": 5,
+      "light_gray_wool": 2,
+      "oak_log": 20,
+      "salmon": 12,
+      "stick": 20,
+      "stone_axe": 1,
+      "stone_pickaxe": 1,
+      "torch": 28,
+      "wheat_seeds": 2,
+      "white_wool": 1,
+      "wooden_pickaxe": 1
+    },
+    "net_gain": {
+      "torch": 28
+    },
+    "previews": [
+      {
+        "output": "torch*4",
+        "grid": [
+          "charcoal*7",
+          "",
+          "stick*27",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "start": 14412,
+    "end": 14468,
+    "before": {
+      "andesite": 12,
+      "black_wool": 1,
+      "bone_meal": 1,
+      "brown_wool": 2,
+      "cobblestone": 86,
+      "cooked_beef": 12,
+      "cooked_mutton": 13,
+      "dirt": 45,
+      "jungle_planks": 17,
+      "leather": 5,
+      "light_gray_wool": 2,
+      "oak_log": 20,
+      "salmon": 12,
+      "stick": 20,
+      "stone_axe": 1,
+      "stone_pickaxe": 1,
+      "torch": 28,
+      "wheat_seeds": 2,
+      "white_wool": 1,
+      "wooden_pickaxe": 1
+    },
+    "after": {
+      "andesite": 12,
+      "black_wool": 1,
+      "bone_meal": 1,
+      "brown_wool": 2,
+      "chest": 2,
+      "cobblestone": 86,
+      "cooked_beef": 12,
+      "cooked_mutton": 13,
+      "dirt": 45,
+      "jungle_planks": 1,
+      "leather": 5,
+      "light_gray_wool": 2,
+      "oak_log": 20,
+      "salmon": 12,
+      "stick": 20,
+      "stone_axe": 1,
+      "stone_pickaxe": 1,
+      "torch": 28,
+      "wheat_seeds": 2,
+      "white_wool": 1,
+      "wooden_pickaxe": 1
+    },
+    "net_gain": {
+      "chest": 2
+    },
+    "previews": [
+      {
+        "output": "chest*1",
+        "grid": [
+          "jungle_planks*2",
+          "jungle_planks*2",
+          "jungle_planks*2",
+          "jungle_planks*2",
+          "",
+          "jungle_planks*2",
+          "jungle_planks*2",
+          "jungle_planks*2",
+          "jungle_planks*2"
+        ]
+      }
+    ]
+  },
+  {
+    "start": 14876,
+    "end": 15064,
+    "before": {
+      "cobblestone": 22,
+      "cooked_beef": 12,
+      "cooked_mutton": 13,
+      "stick": 20,
+      "stone_axe": 1,
+      "stone_pickaxe": 1,
+      "torch": 28,
+      "wooden_pickaxe": 1
+    },
+    "after": {
+      "cobblestone": 16,
+      "cooked_beef": 12,
+      "cooked_mutton": 13,
+      "stick": 16,
+      "stone_axe": 1,
+      "stone_pickaxe": 3,
+      "torch": 28,
+      "wooden_pickaxe": 1
+    },
+    "net_gain": {
+      "stone_pickaxe": 2
+    },
+    "previews": [
+      {
+        "output": "stone_pickaxe*1",
+        "grid": [
+          "cobblestone*5",
+          "cobblestone*5",
+          "cobblestone*5",
+          "",
+          "stick*8",
+          "",
+          "",
+          "",
+          ""
+        ]
+      }
+    ]
+  }
+]

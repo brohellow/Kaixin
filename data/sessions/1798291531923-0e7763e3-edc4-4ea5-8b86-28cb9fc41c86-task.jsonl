@@ -1,0 +1,6 @@
+{"age":0,"step":0,"model":"qwen3:8b","time":"2026-12-26T13:25:31.924548500Z","type":"task","detail":"做一个石斧"}
+{"age":0,"step":0,"model":"qwen3:8b","time":"2026-12-26T13:25:31.929928300Z","type":"request","detail":""}
+{"age":1,"step":0,"model":"qwen3:8b","time":"2026-12-26T13:25:46.945553200Z","type":"plan","detail":[{"op":"craft","item":"stone_pickaxe","n":1,"x":0,"y":0,"z":0}]}
+{"age":2,"step":0,"model":"qwen3:8b","time":"2026-12-26T13:25:46.996347700Z","type":"start","detail":{"op":"craft","item":"stone_pickaxe","n":1,"x":0,"y":0,"z":0}}
+{"age":2,"step":0,"model":"qwen3:8b","time":"2026-12-26T13:25:46.996347700Z","type":"result","detail":"合成完成，背包中有 2 个 stone_pickaxe"}
+{"age":2,"step":1,"model":"qwen3:8b","time":"2026-12-26T13:25:46.996946200Z","type":"stop","detail":"任务完成 · 合成完成，背包中有 2 个 stone_pickaxe"}

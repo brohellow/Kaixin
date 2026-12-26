@@ -1,0 +1,17 @@
+{"age":0,"step":0,"model":"qwen3:8b","time":"2026-12-26T13:26:09.033629300Z","type":"task","detail":"做一个石斧"}
+{"age":0,"step":0,"model":"qwen3:8b","time":"2026-12-26T13:26:09.034134500Z","type":"request","detail":""}
+{"age":1,"step":0,"model":"qwen3:8b","time":"2026-12-26T13:26:31.707204100Z","type":"plan","detail":[{"op":"craft","item":"stone_axe","n":1,"x":0,"y":0,"z":0}]}
+{"age":2,"step":0,"model":"qwen3:8b","time":"2026-12-26T13:26:31.756515100Z","type":"start","detail":{"op":"craft","item":"stone_axe","n":1,"x":0,"y":0,"z":0}}
+{"age":23,"step":0,"model":"qwen3:8b","time":"2026-12-26T13:26:32.796680900Z","type":"failure","detail":"周围没有可放工作台的空地"}
+{"age":23,"step":0,"model":"qwen3:8b","time":"2026-12-26T13:26:32.797834700Z","type":"request","detail":"craft stone_axe · 周围没有可放工作台的空地"}
+{"age":24,"step":0,"model":"qwen3:8b","time":"2026-12-26T13:27:13.978698900Z","type":"plan","detail":[{"op":"walk","item":"","n":0,"x":0,"y":0,"z":1},{"op":"craft","item":"stone_axe","n":1,"x":0,"y":0,"z":0}]}
+{"age":25,"step":0,"model":"qwen3:8b","time":"2026-12-26T13:27:14.013001500Z","type":"start","detail":{"op":"walk","item":"","n":0,"x":0,"y":0,"z":1}}
+{"age":26,"step":0,"model":"qwen3:8b","time":"2026-12-26T13:27:14.080498700Z","type":"path_peak","detail":{"peakMicros":3634,"totalNodes":2,"samples":1,"windowMaxMicros":34,"over2ms":0,"micros":34,"kind":"walk"}}
+{"age":36,"step":0,"model":"qwen3:8b","time":"2026-12-26T13:27:14.580827600Z","type":"result","detail":"第 1 段 · 等待地形加载"}
+{"age":40,"step":1,"model":"qwen3:8b","time":"2026-12-26T13:27:14.781550300Z","type":"start","detail":{"op":"craft","item":"stone_axe","n":1,"x":0,"y":0,"z":0}}
+{"age":40,"step":1,"model":"qwen3:8b","time":"2026-12-26T13:27:14.781550300Z","type":"failure","detail":"周围没有可放工作台的空地"}
+{"age":40,"step":0,"model":"qwen3:8b","time":"2026-12-26T13:27:14.782600600Z","type":"request","detail":"craft stone_axe · 周围没有可放工作台的空地"}
+{"age":41,"step":0,"model":"qwen3:8b","time":"2026-12-26T13:27:17.572746600Z","type":"plan","detail":[{"op":"walk","item":"","n":0,"x":0,"y":0,"z":24},{"op":"craft","item":"stone_axe","n":1,"x":0,"y":0,"z":0}]}
+{"age":42,"step":0,"model":"qwen3:8b","time":"2026-12-26T13:27:17.605893600Z","type":"start","detail":{"op":"walk","item":"","n":0,"x":0,"y":0,"z":24}}
+{"age":43,"step":0,"model":"qwen3:8b","time":"2026-12-26T13:27:17.671564400Z","type":"failure","detail":"目标未加载、被占用或没有安全落脚点"}
+{"age":43,"step":0,"model":"qwen3:8b","time":"2026-12-26T13:27:17.671564400Z","type":"stop","detail":"目标未加载、被占用或没有安全落脚点"}

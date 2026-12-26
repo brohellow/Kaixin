@@ -1,0 +1,1 @@
+{"time":"2026-12-26T12:09:14.907083100Z","model":"qwen3:8b","status":"完成","http":200,"stream":false,"requestBytes":2536,"headersMs":4143,"firstTextMs":-1,"totalMs":4143,"outputChars":23,"reasonChars":0,"finish":"stop","error":"","maxTokens":512,"attempt":0,"inputTokens":623,"outputTokens":8,"kind":"验收","version":"0.7.2"}

@@ -1,0 +1,1029 @@
+{
+  "torchesPlaced": 0,
+  "lastAdvice": "qwen3:8b → planks",
+  "version": 1,
+  "deaths": 0,
+  "heading": 3,
+  "failures": 7,
+  "aiDecisions": 33,
+  "aiFallbacks": 1,
+  "ticks": 13688,
+  "stronghold": false,
+  "baseline": true,
+  "dragon": false,
+  "exitStarted": false,
+  "credits": false,
+  "finished": false,
+  "emptyStart": false,
+  "crossings": [],
+  "netherTrail": [],
+  "fortressSites": [],
+  "portals": [],
+  "deathWorld": "",
+  "phase": "等待模型决策",
+  "last": "已取消等待",
+  "dimension": "minecraft:overworld",
+  "updated": "2026-12-26T13:24:38.775458600Z",
+  "events": [
+    {
+      "tick": 8873,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 67,
+        "y": 126,
+        "z": 0
+      },
+      "detail": "已执行 制作 planks"
+    },
+    {
+      "tick": 8880,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 67,
+        "y": 126,
+        "z": 0
+      },
+      "detail": "等待模型决策"
+    },
+    {
+      "tick": 8882,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 67,
+        "y": 126,
+        "z": 0
+      },
+      "detail": "qwen3:8b → planks"
+    },
+    {
+      "tick": 8882,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 67,
+        "y": 126,
+        "z": 0
+      },
+      "detail": "制作 planks"
+    },
+    {
+      "tick": 8894,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 67,
+        "y": 126,
+        "z": 0
+      },
+      "detail": "已执行 制作 planks"
+    },
+    {
+      "tick": 8901,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 67,
+        "y": 126,
+        "z": 0
+      },
+      "detail": "等待模型决策"
+    },
+    {
+      "tick": 8903,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 67,
+        "y": 126,
+        "z": 0
+      },
+      "detail": "qwen3:8b → planks"
+    },
+    {
+      "tick": 8903,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 67,
+        "y": 126,
+        "z": 0
+      },
+      "detail": "制作 planks"
+    },
+    {
+      "tick": 8915,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 67,
+        "y": 126,
+        "z": 0
+      },
+      "detail": "已执行 制作 planks"
+    },
+    {
+      "tick": 8922,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 67,
+        "y": 126,
+        "z": 0
+      },
+      "detail": "等待模型决策"
+    },
+    {
+      "tick": 8924,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 67,
+        "y": 126,
+        "z": 0
+      },
+      "detail": "qwen3:8b → wood"
+    },
+    {
+      "tick": 8924,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 67,
+        "y": 126,
+        "z": 0
+      },
+      "detail": "采集原木"
+    },
+    {
+      "tick": 9810,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 61,
+        "y": 128,
+        "z": -17
+      },
+      "detail": "已执行 采集原木"
+    },
+    {
+      "tick": 9817,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 61,
+        "y": 128,
+        "z": -17
+      },
+      "detail": "等待模型决策"
+    },
+    {
+      "tick": 9819,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 61,
+        "y": 128,
+        "z": -17
+      },
+      "detail": "qwen3:8b → wood"
+    },
+    {
+      "tick": 9819,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 61,
+        "y": 128,
+        "z": -17
+      },
+      "detail": "采集原木"
+    },
+    {
+      "tick": 10493,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 64,
+        "y": 126,
+        "z": -24
+      },
+      "detail": "已执行 采集原木"
+    },
+    {
+      "tick": 10500,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 64,
+        "y": 126,
+        "z": -24
+      },
+      "detail": "等待模型决策"
+    },
+    {
+      "tick": 10502,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 64,
+        "y": 126,
+        "z": -24
+      },
+      "detail": "qwen3:8b → wood"
+    },
+    {
+      "tick": 10502,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 64,
+        "y": 126,
+        "z": -24
+      },
+      "detail": "采集原木"
+    },
+    {
+      "tick": 11479,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 72,
+        "y": 120,
+        "z": -29
+      },
+      "detail": "已执行 采集原木"
+    },
+    {
+      "tick": 11486,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 72,
+        "y": 120,
+        "z": -29
+      },
+      "detail": "等待模型决策"
+    },
+    {
+      "tick": 11488,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 72,
+        "y": 120,
+        "z": -29
+      },
+      "detail": "qwen3:8b → wood"
+    },
+    {
+      "tick": 11488,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 72,
+        "y": 120,
+        "z": -29
+      },
+      "detail": "采集原木"
+    },
+    {
+      "tick": 12140,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 74,
+        "y": 119,
+        "z": -36
+      },
+      "detail": "已执行 采集原木"
+    },
+    {
+      "tick": 12147,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 74,
+        "y": 118,
+        "z": -36
+      },
+      "detail": "等待模型决策"
+    },
+    {
+      "tick": 12149,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 74,
+        "y": 118,
+        "z": -36
+      },
+      "detail": "qwen3:8b → wood"
+    },
+    {
+      "tick": 12149,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 74,
+        "y": 118,
+        "z": -36
+      },
+      "detail": "采集原木"
+    },
+    {
+      "tick": 13119,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 108,
+        "z": -45
+      },
+      "detail": "采集原木 · 起点不是安全的完整地面"
+    },
+    {
+      "tick": 13132,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 108,
+        "z": -45
+      },
+      "detail": "等待模型决策"
+    },
+    {
+      "tick": 13134,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 108,
+        "z": -45
+      },
+      "detail": "qwen3:8b → wood"
+    },
+    {
+      "tick": 13134,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 108,
+        "z": -45
+      },
+      "detail": "采集原木"
+    },
+    {
+      "tick": 13350,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 108,
+        "z": -45
+      },
+      "detail": "手动操作已接管"
+    },
+    {
+      "tick": 13350,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "从当前装备恢复挑战"
+    },
+    {
+      "tick": 13351,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "等待模型决策"
+    },
+    {
+      "tick": 13353,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "qwen3:8b → planks"
+    },
+    {
+      "tick": 13353,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "制作 planks"
+    },
+    {
+      "tick": 13365,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "已执行 制作 planks"
+    },
+    {
+      "tick": 13372,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "等待模型决策"
+    },
+    {
+      "tick": 13374,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "qwen3:8b → planks"
+    },
+    {
+      "tick": 13374,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "制作 planks"
+    },
+    {
+      "tick": 13386,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "已执行 制作 planks"
+    },
+    {
+      "tick": 13393,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "等待模型决策"
+    },
+    {
+      "tick": 13395,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "qwen3:8b → planks"
+    },
+    {
+      "tick": 13395,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "制作 planks"
+    },
+    {
+      "tick": 13407,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "已执行 制作 planks"
+    },
+    {
+      "tick": 13414,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "等待模型决策"
+    },
+    {
+      "tick": 13416,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "qwen3:8b → planks"
+    },
+    {
+      "tick": 13416,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "制作 planks"
+    },
+    {
+      "tick": 13428,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "已执行 制作 planks"
+    },
+    {
+      "tick": 13435,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "等待模型决策"
+    },
+    {
+      "tick": 13437,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "qwen3:8b → planks"
+    },
+    {
+      "tick": 13437,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "制作 planks"
+    },
+    {
+      "tick": 13449,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "已执行 制作 planks"
+    },
+    {
+      "tick": 13456,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "等待模型决策"
+    },
+    {
+      "tick": 13458,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "qwen3:8b → planks"
+    },
+    {
+      "tick": 13458,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "制作 planks"
+    },
+    {
+      "tick": 13470,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "已执行 制作 planks"
+    },
+    {
+      "tick": 13477,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "等待模型决策"
+    },
+    {
+      "tick": 13479,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "qwen3:8b → planks"
+    },
+    {
+      "tick": 13479,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "制作 planks"
+    },
+    {
+      "tick": 13491,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "已执行 制作 planks"
+    },
+    {
+      "tick": 13498,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "等待模型决策"
+    },
+    {
+      "tick": 13500,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "qwen3:8b → planks"
+    },
+    {
+      "tick": 13500,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "制作 planks"
+    },
+    {
+      "tick": 13512,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "已执行 制作 planks"
+    },
+    {
+      "tick": 13519,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "等待模型决策"
+    },
+    {
+      "tick": 13521,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "qwen3:8b → planks"
+    },
+    {
+      "tick": 13521,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "制作 planks"
+    },
+    {
+      "tick": 13533,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "已执行 制作 planks"
+    },
+    {
+      "tick": 13540,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "等待模型决策"
+    },
+    {
+      "tick": 13542,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "qwen3:8b → planks"
+    },
+    {
+      "tick": 13542,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "制作 planks"
+    },
+    {
+      "tick": 13554,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "已执行 制作 planks"
+    },
+    {
+      "tick": 13561,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "等待模型决策"
+    },
+    {
+      "tick": 13563,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "qwen3:8b → planks"
+    },
+    {
+      "tick": 13563,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "制作 planks"
+    },
+    {
+      "tick": 13575,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "已执行 制作 planks"
+    },
+    {
+      "tick": 13582,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "等待模型决策"
+    },
+    {
+      "tick": 13584,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "qwen3:8b → planks"
+    },
+    {
+      "tick": 13584,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "制作 planks"
+    },
+    {
+      "tick": 13596,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "已执行 制作 planks"
+    },
+    {
+      "tick": 13603,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "等待模型决策"
+    },
+    {
+      "tick": 13605,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "qwen3:8b → planks"
+    },
+    {
+      "tick": 13605,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "制作 planks"
+    },
+    {
+      "tick": 13617,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "已执行 制作 planks"
+    },
+    {
+      "tick": 13624,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "等待模型决策"
+    },
+    {
+      "tick": 13626,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "qwen3:8b → planks"
+    },
+    {
+      "tick": 13626,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "制作 planks"
+    },
+    {
+      "tick": 13638,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "已执行 制作 planks"
+    },
+    {
+      "tick": 13645,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "等待模型决策"
+    },
+    {
+      "tick": 13647,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "qwen3:8b → planks"
+    },
+    {
+      "tick": 13647,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "制作 planks"
+    },
+    {
+      "tick": 13659,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "已执行 制作 planks"
+    },
+    {
+      "tick": 13666,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "等待模型决策"
+    },
+    {
+      "tick": 13668,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "qwen3:8b → planks"
+    },
+    {
+      "tick": 13668,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "制作 planks"
+    },
+    {
+      "tick": 13680,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "已执行 制作 planks"
+    },
+    {
+      "tick": 13687,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "等待模型决策"
+    },
+    {
+      "tick": 13688,
+      "dimension": "minecraft:overworld",
+      "where": {
+        "x": 63,
+        "y": 109,
+        "z": -44
+      },
+      "detail": "已取消等待"
+    }
+  ]
+}

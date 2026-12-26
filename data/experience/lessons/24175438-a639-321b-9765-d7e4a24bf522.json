@@ -1,0 +1,106 @@
+[
+  {
+    "task": "从零做木镐并装备到第2格",
+    "plan": [
+      {
+        "op": "craft",
+        "item": "wooden_pickaxe",
+        "n": 1,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      {
+        "op": "equip",
+        "item": "wooden_pickaxe",
+        "n": 2,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    ],
+    "verifiedSteps": 0,
+    "result": "游戏窗口已切出，任务暂停",
+    "updated": "2026-12-26T06:35:29.568085700Z"
+  },
+  {
+    "task": "从零做木镐并装备到第2格",
+    "plan": [
+      {
+        "op": "craft",
+        "item": "wooden_pickaxe",
+        "n": 1,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      {
+        "op": "equip",
+        "item": "wooden_pickaxe",
+        "n": 2,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    ],
+    "verifiedSteps": 2,
+    "result": "任务完成 · 已装备到第 2 格",
+    "updated": "2026-12-26T06:36:00.360595Z"
+  },
+  {
+    "task": "从零做石镐并装备到第2格",
+    "plan": [
+      {
+        "op": "equip",
+        "item": "stone_pickaxe",
+        "n": 2,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    ],
+    "verifiedSteps": 1,
+    "result": "任务完成 · 已装备到第 2 格",
+    "updated": "2026-12-26T09:14:18.527339100Z"
+  },
+  {
+    "task": "做一个石斧",
+    "plan": [
+      {
+        "op": "craft",
+        "item": "stone_pickaxe",
+        "n": 1,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    ],
+    "verifiedSteps": 1,
+    "result": "任务完成 · 合成完成，背包中有 2 个 stone_pickaxe",
+    "updated": "2026-12-26T13:25:47.003415300Z"
+  },
+  {
+    "task": "做一个石斧",
+    "plan": [
+      {
+        "op": "walk",
+        "item": "",
+        "n": 0,
+        "x": 0,
+        "y": 0,
+        "z": 24
+      },
+      {
+        "op": "craft",
+        "item": "stone_axe",
+        "n": 1,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    ],
+    "verifiedSteps": 0,
+    "result": "目标未加载、被占用或没有安全落脚点",
+    "updated": "2026-12-26T13:27:17.671564400Z"
+  }
+]
