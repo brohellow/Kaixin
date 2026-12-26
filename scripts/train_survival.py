@@ -126,15 +126,16 @@ def train(refine=False):
             a=by[task(s)];a['total']+=1;a['match']+=int(int(top[i])==int(ty[i]))
         report['simulated']=by
     base=json.loads((ROOT/'models/basics-v1/candidate/policy.json').read_text('utf8'))
+    version='v3' if refine else 'v2'
     observations=[];game_counts=collections.defaultdict(collections.Counter)
     for r in hold:
         s=r['state'];current=rank(policy,s);old=oldscore(base,s)['suggestion']
-        for name,pred in [('v1',old),('v2',current[0] if current else None)]:
+        for name,pred in [('v1',old),(version,current[0] if current else None)]:
             c=game_counts[name]
             if len(s['choices'])<2:c['single']+=1
             elif not pred:c['abstain']+=1
             else:c['compared']+=1;c['same_qwen']+=int(pred==r['action'])
-        observations.append(dict(file=r['file'],tick=r['tick'],choices=s['choices'],qwen=r['action'],v1=old,v2=current))
+        observations.append(dict(file=r['file'],tick=r['tick'],choices=s['choices'],qwen=r['action'],v1=old,**{version:current}))
     report['shadow']=game_counts
     report['worlds']=[dict(case=e['case'],verdict=e['verdict'],file=e['file']) for e in ledger if e['probe']]
     save(dest/'loss.jsonl',history);save(dest/'shadow.jsonl',observations)
