@@ -34,7 +34,8 @@ def rank(policy,s):
     return (list(choices)[scores.index(best)],1/sum(math.exp(x-best) for x in scores))
 def identify(r):
     return (task(r['state']),slots(r['state']),tuple(sorted(r['state']['choices'])))
-def train():
+def train(refine=False):
+    dest=ROOT/'models'/'survival-v3' if refine else OUT
     import torch
     from torch import nn
     torch.set_num_threads(2);torch.manual_seed(2027)
@@ -54,6 +55,17 @@ def train():
     review=list(lines(OUT/'qwen_review.jsonl'))
     rejected={identify(r) for r in review if r['split']=='train' and r['opinion']!=r['action']}
     rows['train']=[r for r in rows['train'] if identify(r) not in rejected]+prior
+    if refine:
+        examples=list(lines(dest/'on_policy.jsonl'))
+        if not examples:raise RuntimeError('Run rollout_school.py before refinement')
+        seen={identify(r) for r in rows['train']}
+        extra=[]
+        for r in examples:
+            key=identify(r)
+            if key in withheld or key in denied or key in rejected:continue
+            copies=(5 if r['deviation'] else 1)-int(key in seen)
+            extra.extend([r]*copies)
+        rows['train']+=extra
     trainset=rows['train']
     feats=sorted({k for r in trainset for a in r['state']['choices'] for k in inputs(r['state'],a)})
     labels=sorted({squash(r['action']) for r in trainset})
@@ -84,12 +96,12 @@ def train():
             history.append(dict(epoch=epoch,train=total/len(y),validation=vl))
         if vl<best:
             best=vl;chosen=epoch
-            policy=dict(name='Kaixin',version='survival-v2',mode='candidate',keys=feats,actions=labels,
+            policy=dict(name='Kaixin',version=dest.name,mode='candidate',keys=feats,actions=labels,
                         tasks=sorted(GOALS)+['pickup'],epoch=epoch,weights={k:v.tolist() for k,v in net.state_dict().items()})
-            tmp=OUT/'checkpoint.tmp';tmp.write_text(json.dumps(policy,ensure_ascii=False),encoding='utf8');tmp.replace(OUT/'checkpoint.json')
+            tmp=dest/'checkpoint.tmp';tmp.write_text(json.dumps(policy,ensure_ascii=False),encoding='utf8');tmp.replace(dest/'checkpoint.json')
         if epoch%10==0:print(epoch,vl,flush=True)
         if epoch-chosen>=10:break
-    policy=json.loads((OUT/'checkpoint.json').read_text('utf8'))
+    policy=json.loads((dest/'checkpoint.json').read_text('utf8'))
     net.load_state_dict({k:torch.tensor(w) for k,w in policy['weights'].items()})
     report=dict(teacher='offline resource planner + local Qwen examples',best_epoch=chosen,epochs=len(history),
                 sizes={k:len(v) for k,v in rows.items()},sources=dict(collections.Counter(r['source'] for r in trainset)),
@@ -103,6 +115,7 @@ def train():
             if z:
                 stats['compared']+=1;stats['same_script']+=int(z[0]==r['action']);stats['same_qwen']+=int(z[0]==r['opinion'])
         return dict(stats)
+    report['distinct_train']=len({identify(r) for r in trainset})
     report['audit_test']=compare([r for r in review if r['split']=='test'])
     with torch.no_grad():
         tx,tm,ty=batches['test'];top=logits(tx,tm).argmax(-1)
@@ -124,9 +137,12 @@ def train():
         observations.append(dict(file=r['file'],tick=r['tick'],choices=s['choices'],qwen=r['action'],v1=old,v2=current))
     report['shadow']=game_counts
     report['worlds']=[dict(case=e['case'],verdict=e['verdict'],file=e['file']) for e in ledger if e['probe']]
-    save(OUT/'loss.jsonl',history);save(OUT/'shadow.jsonl',observations)
+    save(dest/'loss.jsonl',history);save(dest/'shadow.jsonl',observations)
     for filename,d in [('policy.json',policy),('stats.json',report)]:
-        tmp=OUT/(filename+'.tmp');tmp.write_text(json.dumps(d,ensure_ascii=False,indent=2),encoding='utf8');tmp.replace(OUT/filename)
+        tmp=dest/(filename+'.tmp');tmp.write_text(json.dumps(d,ensure_ascii=False,indent=2),encoding='utf8');tmp.replace(dest/filename)
     print(json.dumps({k:v for k,v in report.items() if k!='worlds'},ensure_ascii=False),flush=True)
-    after('survival',OUT)
-if __name__=='__main__':train()
+    if refine:
+        from rollout_school import compare
+        compare()
+    after('survival',dest)
+if __name__=='__main__':train('--refine' in sys.argv)

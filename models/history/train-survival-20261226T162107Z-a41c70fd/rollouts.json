@@ -1,0 +1,78 @@
+{
+  "v2": {
+    "pick": {
+      "starts": 150,
+      "end_state_reached": 150,
+      "actions": 338,
+      "same_first": 145
+    },
+    "all": {
+      "starts": 750,
+      "end_state_reached": 750,
+      "actions": 2081,
+      "same_first": 728
+    },
+    "logs": {
+      "starts": 150,
+      "end_state_reached": 150,
+      "actions": 239,
+      "same_first": 145
+    },
+    "iron": {
+      "starts": 150,
+      "end_state_reached": 150,
+      "actions": 674,
+      "same_first": 143
+    },
+    "light": {
+      "starts": 150,
+      "end_state_reached": 150,
+      "actions": 503,
+      "same_first": 148
+    },
+    "axe": {
+      "starts": 150,
+      "end_state_reached": 150,
+      "actions": 327,
+      "same_first": 147
+    }
+  },
+  "v3": {
+    "pick": {
+      "starts": 150,
+      "end_state_reached": 150,
+      "actions": 337,
+      "same_first": 148
+    },
+    "all": {
+      "starts": 750,
+      "end_state_reached": 750,
+      "actions": 2081,
+      "same_first": 737
+    },
+    "logs": {
+      "starts": 150,
+      "end_state_reached": 150,
+      "actions": 242,
+      "same_first": 147
+    },
+    "iron": {
+      "starts": 150,
+      "end_state_reached": 150,
+      "actions": 674,
+      "same_first": 146
+    },
+    "light": {
+      "starts": 150,
+      "end_state_reached": 150,
+      "actions": 502,
+      "same_first": 149
+    },
+    "axe": {
+      "starts": 150,
+      "end_state_reached": 150,
+      "actions": 326,
+      "same_first": 147
+    }
+  }
+}

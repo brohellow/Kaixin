@@ -53,7 +53,7 @@ def archive(kind,folder):
     out.mkdir(parents=True)
     meta={'model':'Kaixin','tag':tag,'type':kind,'sha256':{}}
     for p in folder.iterdir():
-        if p.name in ('policy.json','stats.json','loss.jsonl','summary.json','tool_preference.json','sprint_gru.pt','validation_loss.json'):
+        if p.name in ('policy.json','stats.json','loss.jsonl','rollouts.json','summary.json','tool_preference.json','sprint_gru.pt','validation_loss.json'):
             b=checked(p);(out/p.name).write_bytes(b);meta['sha256'][p.name]=hashlib.sha256(b).hexdigest()
     if not meta['sha256']:raise ValueError('missing artifacts')
     (out/'manifest.json').write_text(json.dumps(meta,indent=2),encoding='utf8')
