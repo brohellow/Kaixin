@@ -1,0 +1,9 @@
+{
+  "type": "policy",
+  "version": "0.7.5",
+  "archivedUTC": "2026-12-26T15:53:49.805827+00:00",
+  "tag": "train-policy-20261226T155349Z-0e25e5ee",
+  "sha256": {
+    "policy.json": "01dca785ca3dfcf347f68283f3cb5a54e8b1170dc59e7b817f1e9d2066d92924"
+  }
+}
