@@ -1,0 +1,10 @@
+{
+  "model": "Kaixin",
+  "tag": "train-survival-20261226T161703Z-8185eb14",
+  "type": "survival",
+  "sha256": {
+    "loss.jsonl": "3306bd0c3081819ae073e5a640db82f958e216216df7dc956a5ed71e92c4859b",
+    "policy.json": "ef2c8bbf35c413fbca8f9a5081390e329cced39673949fd1ac63c9ceab59d581",
+    "stats.json": "9e79e3eb04799bb645817c055d8f091e90f74802f5e310f9f39d5a0e389af258"
+  }
+}

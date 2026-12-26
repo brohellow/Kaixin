@@ -1,0 +1,6 @@
+{"request":1,"distance":{"pickup_birch_log":4.0,"pickup_jungle_log":7.0,"pickup_oak_log":6.082762530298219,"pickup_spruce_log":5.0990195135927845},"tick":32}
+{"request":2,"distance":{"pickup_birch_log":6.423256648117734,"pickup_jungle_log":12.025756258274836,"pickup_spruce_log":7.159485035083786},"tick":63}
+{"request":3,"distance":{"pickup_jungle_log":8.721542642963316,"pickup_spruce_log":8.219879220209913},"tick":94}
+{"request":4,"distance":{"pickup_spruce_log":8.101854757452013},"tick":134}
+{"request":5,"distance":{},"tick":222}
+{"request":6,"distance":{},"tick":225}

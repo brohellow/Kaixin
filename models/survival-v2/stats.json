@@ -1,0 +1,112 @@
+{
+  "teacher": "offline resource planner + local Qwen examples",
+  "best_epoch": 43,
+  "epochs": 53,
+  "sizes": {
+    "train": 16723,
+    "validation": 2170,
+    "test": 2117
+  },
+  "sources": {
+    "planner": 15636,
+    "flat_ground": 950,
+    "paper": 133,
+    "game": 4
+  },
+  "planner_sha256": "54c3e433073751fdf177faf866b8725dbdb678f1f38691bb7bae2f9ed5897c09",
+  "teacher_review": 192,
+  "train_disagreements": 84,
+  "audit_test": {
+    "total": 64,
+    "compared": 64,
+    "same_script": 62,
+    "same_qwen": 28
+  },
+  "simulated": {
+    "iron": {
+      "total": 603,
+      "match": 585
+    },
+    "logs": {
+      "total": 243,
+      "match": 239
+    },
+    "pick": {
+      "total": 306,
+      "match": 301
+    },
+    "axe": {
+      "total": 296,
+      "match": 294
+    },
+    "light": {
+      "total": 537,
+      "match": 532
+    },
+    "pickup": {
+      "total": 132,
+      "match": 132
+    }
+  },
+  "shadow": {
+    "v1": {
+      "single": 16,
+      "abstain": 16,
+      "compared": 12,
+      "same_qwen": 8
+    },
+    "v2": {
+      "single": 16,
+      "abstain": 6,
+      "compared": 22,
+      "same_qwen": 16
+    }
+  },
+  "worlds": [
+    {
+      "case": "A09",
+      "verdict": "fail",
+      "file": "1798296629320-bc44106a-a453-4f88-b037-3150db59de63.jsonl"
+    },
+    {
+      "case": "A09",
+      "verdict": "fail",
+      "file": "1798301617068-0bbc1734-7f31-4af8-85eb-c082cec6f56c.jsonl"
+    },
+    {
+      "case": "A01",
+      "verdict": "pass",
+      "file": "1798296673496-74e3e2cb-4f60-40d1-82e8-3b5b875bca93.jsonl"
+    },
+    {
+      "case": "A01",
+      "verdict": "pass",
+      "file": "1798297065761-1238e2be-31fc-46f6-9011-f8fd0b68c5fb.jsonl"
+    },
+    {
+      "case": "A01",
+      "verdict": "pass",
+      "file": "1798297889023-41ff84e5-e198-460e-8e26-c35cd2f7452d.jsonl"
+    },
+    {
+      "case": "A01",
+      "verdict": "pass",
+      "file": "1798301572759-dea0f0c5-95ce-42df-988a-b6420a910e73.jsonl"
+    },
+    {
+      "case": "G01",
+      "verdict": "pass",
+      "file": "1798296711451-d559a557-6a17-4a8b-838a-5a31e3c816dd.jsonl"
+    },
+    {
+      "case": "G01",
+      "verdict": "pass",
+      "file": "1798297102989-cb66d5a9-e969-414d-acfd-a8d103afeb78.jsonl"
+    },
+    {
+      "case": "G01",
+      "verdict": "fail",
+      "file": "1798301656516-c07d926e-39fc-4235-8070-b9e6563dd819.jsonl"
+    }
+  ]
+}

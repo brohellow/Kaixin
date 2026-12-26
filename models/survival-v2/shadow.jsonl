@@ -1,0 +1,44 @@
+{"file": "1798296629320-bc44106a-a453-4f88-b037-3150db59de63.jsonl", "tick": 32, "choices": ["stone_axe"], "qwen": "stone_axe", "v1": "stone_axe", "v2": ["stone_axe", 1.0]}
+{"file": "1798296629320-bc44106a-a453-4f88-b037-3150db59de63.jsonl", "tick": 108, "choices": ["wood"], "qwen": "wood", "v1": "wood", "v2": ["wood", 1.0]}
+{"file": "1798301617068-0bbc1734-7f31-4af8-85eb-c082cec6f56c.jsonl", "tick": 32, "choices": ["stone_axe"], "qwen": "stone_axe", "v1": "stone_axe", "v2": ["stone_axe", 1.0]}
+{"file": "1798301617068-0bbc1734-7f31-4af8-85eb-c082cec6f56c.jsonl", "tick": 108, "choices": ["wood"], "qwen": "wood", "v1": "wood", "v2": ["wood", 1.0]}
+{"file": "1798296673496-74e3e2cb-4f60-40d1-82e8-3b5b875bca93.jsonl", "tick": 32, "choices": ["pickup_birch_log", "pickup_jungle_log", "pickup_oak_log", "pickup_spruce_log"], "qwen": "pickup_oak_log", "v1": null, "v2": null}
+{"file": "1798296673496-74e3e2cb-4f60-40d1-82e8-3b5b875bca93.jsonl", "tick": 55, "choices": ["pickup_birch_log", "pickup_jungle_log", "pickup_spruce_log"], "qwen": "pickup_birch_log", "v1": null, "v2": null}
+{"file": "1798296673496-74e3e2cb-4f60-40d1-82e8-3b5b875bca93.jsonl", "tick": 87, "choices": ["pickup_jungle_log", "pickup_spruce_log"], "qwen": "pickup_jungle_log", "v1": null, "v2": null}
+{"file": "1798296673496-74e3e2cb-4f60-40d1-82e8-3b5b875bca93.jsonl", "tick": 175, "choices": ["pickup_spruce_log"], "qwen": "pickup_spruce_log", "v1": "pickup_spruce_log", "v2": ["pickup_spruce_log", 1.0]}
+{"file": "1798297065761-1238e2be-31fc-46f6-9011-f8fd0b68c5fb.jsonl", "tick": 32, "choices": ["pickup_birch_log", "pickup_jungle_log", "pickup_oak_log", "pickup_spruce_log"], "qwen": "pickup_oak_log", "v1": "pickup_oak_log", "v2": ["pickup_oak_log", 0.9999999469540327]}
+{"file": "1798297065761-1238e2be-31fc-46f6-9011-f8fd0b68c5fb.jsonl", "tick": 55, "choices": ["pickup_birch_log", "pickup_jungle_log", "pickup_spruce_log"], "qwen": "pickup_birch_log", "v1": "pickup_spruce_log", "v2": ["pickup_spruce_log", 0.9999999340625251]}
+{"file": "1798297065761-1238e2be-31fc-46f6-9011-f8fd0b68c5fb.jsonl", "tick": 87, "choices": ["pickup_jungle_log", "pickup_spruce_log"], "qwen": "pickup_jungle_log", "v1": "pickup_jungle_log", "v2": ["pickup_jungle_log", 0.9999999863916345]}
+{"file": "1798297065761-1238e2be-31fc-46f6-9011-f8fd0b68c5fb.jsonl", "tick": 175, "choices": ["pickup_spruce_log"], "qwen": "pickup_spruce_log", "v1": "pickup_spruce_log", "v2": ["pickup_spruce_log", 1.0]}
+{"file": "1798297889023-41ff84e5-e198-460e-8e26-c35cd2f7452d.jsonl", "tick": 32, "choices": ["pickup_birch_log", "pickup_jungle_log", "pickup_oak_log", "pickup_spruce_log"], "qwen": "pickup_oak_log", "v1": "pickup_oak_log", "v2": ["pickup_oak_log", 0.9999999469540327]}
+{"file": "1798297889023-41ff84e5-e198-460e-8e26-c35cd2f7452d.jsonl", "tick": 56, "choices": ["pickup_birch_log", "pickup_jungle_log", "pickup_spruce_log"], "qwen": "pickup_birch_log", "v1": "pickup_spruce_log", "v2": ["pickup_spruce_log", 0.9999999340625251]}
+{"file": "1798297889023-41ff84e5-e198-460e-8e26-c35cd2f7452d.jsonl", "tick": 88, "choices": ["pickup_jungle_log", "pickup_spruce_log"], "qwen": "pickup_jungle_log", "v1": "pickup_jungle_log", "v2": ["pickup_jungle_log", 0.9999999863916345]}
+{"file": "1798297889023-41ff84e5-e198-460e-8e26-c35cd2f7452d.jsonl", "tick": 176, "choices": ["pickup_spruce_log"], "qwen": "pickup_spruce_log", "v1": "pickup_spruce_log", "v2": ["pickup_spruce_log", 1.0]}
+{"file": "1798301572759-dea0f0c5-95ce-42df-988a-b6420a910e73.jsonl", "tick": 32, "choices": ["pickup_birch_log", "pickup_jungle_log", "pickup_oak_log", "pickup_spruce_log"], "qwen": "pickup_oak_log", "v1": "pickup_birch_log", "v2": ["pickup_birch_log", 0.9999999644050607]}
+{"file": "1798301572759-dea0f0c5-95ce-42df-988a-b6420a910e73.jsonl", "tick": 63, "choices": ["pickup_birch_log", "pickup_jungle_log", "pickup_spruce_log"], "qwen": "pickup_birch_log", "v1": "pickup_birch_log", "v2": ["pickup_birch_log", 0.9999999452828686]}
+{"file": "1798301572759-dea0f0c5-95ce-42df-988a-b6420a910e73.jsonl", "tick": 94, "choices": ["pickup_jungle_log", "pickup_spruce_log"], "qwen": "pickup_jungle_log", "v1": "pickup_spruce_log", "v2": ["pickup_spruce_log", 0.9999999449655018]}
+{"file": "1798301572759-dea0f0c5-95ce-42df-988a-b6420a910e73.jsonl", "tick": 134, "choices": ["pickup_spruce_log"], "qwen": "pickup_spruce_log", "v1": "pickup_spruce_log", "v2": ["pickup_spruce_log", 1.0]}
+{"file": "1798296711451-d559a557-6a17-4a8b-838a-5a31e3c816dd.jsonl", "tick": 32, "choices": ["wood"], "qwen": "wood", "v1": "wood", "v2": ["wood", 1.0]}
+{"file": "1798296711451-d559a557-6a17-4a8b-838a-5a31e3c816dd.jsonl", "tick": 844, "choices": ["furnace", "pickup_stick", "planks"], "qwen": "planks", "v1": null, "v2": ["planks", 0.9999353003927415]}
+{"file": "1798296711451-d559a557-6a17-4a8b-838a-5a31e3c816dd.jsonl", "tick": 865, "choices": ["furnace", "pickup_stick"], "qwen": "furnace", "v1": null, "v2": ["pickup_stick", 0.6462081754069309]}
+{"file": "1798296711451-d559a557-6a17-4a8b-838a-5a31e3c816dd.jsonl", "tick": 934, "choices": ["pickup_stick", "planks"], "qwen": "planks", "v1": null, "v2": ["planks", 0.9998836735425525]}
+{"file": "1798296711451-d559a557-6a17-4a8b-838a-5a31e3c816dd.jsonl", "tick": 955, "choices": ["charcoal", "pickup_stick"], "qwen": "charcoal", "v1": null, "v2": ["charcoal", 0.9999372751208888]}
+{"file": "1798296711451-d559a557-6a17-4a8b-838a-5a31e3c816dd.jsonl", "tick": 1815, "choices": ["pickup_stick", "planks", "torch"], "qwen": "torch", "v1": null, "v2": ["torch", 0.9999469465341503]}
+{"file": "1798296711451-d559a557-6a17-4a8b-838a-5a31e3c816dd.jsonl", "tick": 1901, "choices": ["pickup_stick", "place_torch"], "qwen": "place_torch", "v1": null, "v2": ["place_torch", 0.9999999848533792]}
+{"file": "1798297102989-cb66d5a9-e969-414d-acfd-a8d103afeb78.jsonl", "tick": 32, "choices": ["wood"], "qwen": "wood", "v1": "wood", "v2": ["wood", 1.0]}
+{"file": "1798297102989-cb66d5a9-e969-414d-acfd-a8d103afeb78.jsonl", "tick": 585, "choices": ["furnace", "planks"], "qwen": "planks", "v1": "planks", "v2": ["planks", 0.9999991640132563]}
+{"file": "1798297102989-cb66d5a9-e969-414d-acfd-a8d103afeb78.jsonl", "tick": 606, "choices": ["furnace"], "qwen": "furnace", "v1": "furnace", "v2": ["furnace", 1.0]}
+{"file": "1798297102989-cb66d5a9-e969-414d-acfd-a8d103afeb78.jsonl", "tick": 675, "choices": ["planks"], "qwen": "planks", "v1": "planks", "v2": ["planks", 1.0]}
+{"file": "1798297102989-cb66d5a9-e969-414d-acfd-a8d103afeb78.jsonl", "tick": 696, "choices": ["charcoal", "wood"], "qwen": "charcoal", "v1": "charcoal", "v2": ["charcoal", 0.9999588448382384]}
+{"file": "1798297102989-cb66d5a9-e969-414d-acfd-a8d103afeb78.jsonl", "tick": 1360, "choices": ["pickup_stick", "planks", "torch"], "qwen": "torch", "v1": null, "v2": ["torch", 0.9983797005080826]}
+{"file": "1798297102989-cb66d5a9-e969-414d-acfd-a8d103afeb78.jsonl", "tick": 1433, "choices": ["dark_ore", "pickup_stick"], "qwen": "dark_ore", "v1": null, "v2": ["dark_ore", 0.9999982572513431]}
+{"file": "1798297102989-cb66d5a9-e969-414d-acfd-a8d103afeb78.jsonl", "tick": 1481, "choices": ["pickup_stick", "place_torch"], "qwen": "place_torch", "v1": null, "v2": ["place_torch", 0.9999995400062514]}
+{"file": "1798301656516-c07d926e-39fc-4235-8070-b9e6563dd819.jsonl", "tick": 32, "choices": ["wood"], "qwen": "wood", "v1": "wood", "v2": ["wood", 1.0]}
+{"file": "1798301656516-c07d926e-39fc-4235-8070-b9e6563dd819.jsonl", "tick": 610, "choices": ["furnace", "planks"], "qwen": "planks", "v1": "planks", "v2": ["planks", 0.999999370824936]}
+{"file": "1798301656516-c07d926e-39fc-4235-8070-b9e6563dd819.jsonl", "tick": 631, "choices": ["furnace"], "qwen": "furnace", "v1": "furnace", "v2": ["furnace", 1.0]}
+{"file": "1798301656516-c07d926e-39fc-4235-8070-b9e6563dd819.jsonl", "tick": 700, "choices": ["pickup_stick", "planks"], "qwen": "planks", "v1": null, "v2": ["pickup_stick", 0.8320600809144174]}
+{"file": "1798301656516-c07d926e-39fc-4235-8070-b9e6563dd819.jsonl", "tick": 730, "choices": ["defend"], "qwen": "defend", "v1": null, "v2": null}
+{"file": "1798301656516-c07d926e-39fc-4235-8070-b9e6563dd819.jsonl", "tick": 838, "choices": ["defend"], "qwen": "defend", "v1": null, "v2": null}
+{"file": "1798301656516-c07d926e-39fc-4235-8070-b9e6563dd819.jsonl", "tick": 988, "choices": ["charcoal", "pickup_slime_ball", "wood"], "qwen": "charcoal", "v1": null, "v2": null}
+{"file": "1798301656516-c07d926e-39fc-4235-8070-b9e6563dd819.jsonl", "tick": 1874, "choices": ["dark_ore", "pickup_slime_ball", "pickup_stick"], "qwen": "dark_ore", "v1": null, "v2": null}
+{"file": "1798301656516-c07d926e-39fc-4235-8070-b9e6563dd819.jsonl", "tick": 1930, "choices": ["pickup_slime_ball", "place_torch"], "qwen": "place_torch", "v1": null, "v2": null}
