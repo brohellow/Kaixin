@@ -24,6 +24,6 @@ Qwen 对林地拾取和无煤照明各两轮均判定通过。白桦树造斧一
 1. 查看单例建议可运行 `python -X utf8 scripts/mc_basics.py --predict models/basics-v1/example.json`。输入格式参考 example.json，候选合法性需由调用方检查，禁止直接串到游戏按键。
 2. 重新汇总当前本机沙盒记录可运行 `python -X utf8 scripts/mc_replay.py`。回放只读模型和游戏事件，不控制游戏。若移至其他电脑，须另外保留对应 data/labs 隔离记录。
 3. 如需重训，依次运行 `python -X utf8 scripts/mc_teacher.py`、`python -X utf8 scripts/mc_review.py`、`python -X utf8 scripts/mc_basics.py`。前两步按记录编号续跑，已完成的题不再请求。接口固定为 127.0.0.1:11434。第三步会扫描本机既有隔离记录，新增历史记录会影响训练集。
-4. 另采新游戏回放可运行 `python -X utf8 model_lab.py --qwen --training-probe --scene 1`。场景 1 为拾取，2 为照明，6 为造斧。一次只运行一个，需要当前本机 0.7.4 包、游戏依赖和资源。每次创建新世界，限时 360 秒。生成的记录不回写正式实例，带 holdout 标记，不入训练。
+4. 另采新游戏回放请在配套 CraftPilot 根目录运行 `python -X utf8 tools/model_lab.py --qwen --training-probe --scene 1`。场景 1 为拾取，2 为照明，6 为造斧。一次只运行一个，需要对应版本的本机模组包、游戏依赖和资源。每次创建新世界，限时 360 秒。生成的记录不回写正式实例，带 holdout 标记，不入训练。
 
 本版本不具备长期无人值守、独立生存或自我更新能力。训练中没有改变正式存档。

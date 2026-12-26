@@ -1,5 +1,5 @@
 """Segment human recordings into causal observation sequences, offline only."""
-import os,json,hashlib,argparse
+import gzip,io,os,json,hashlib,argparse
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 DEFAULT=Path(os.environ.get("CRAFTPILOT_INSTANCE",r"D:\H\soft\pcl2\.minecraft\versions\26.2-CraftPilot-Smart"))/'CraftPilotMemory'/'demonstrations'
@@ -44,10 +44,10 @@ def main():
         if src.is_symlink():continue
         out.mkdir(exist_ok=True,parents=True)
         label=hashlib.sha256(src.name.encode()).hexdigest()[:16]
-        tmp=out/(label+'.tmp');target=out/(label+'.jsonl')
+        tmp=out/(label+'.tmp');target=out/(label+'.jsonl.gz')
         try:
             n=0
-            with tmp.open('w',encoding='utf8') as f:
+            with tmp.open('wb') as raw, gzip.GzipFile(filename='',mode='wb',fileobj=raw,mtime=0) as gz, io.TextIOWrapper(gz,encoding='utf8',newline='\n') as f:
                 for sample in segments(src):
                     sample['session']=label
                     f.write(json.dumps(sample,ensure_ascii=False,separators=(',',':'))+'\n');n+=1

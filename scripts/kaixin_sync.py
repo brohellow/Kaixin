@@ -1,6 +1,6 @@
 """Private, local-only import and GitHub backup for Kaixin."""
 from pathlib import Path
-import sys,os,json,hashlib,time,uuid,subprocess as sp,re,datetime as dt,shutil
+import gzip,sys,os,json,hashlib,time,uuid,subprocess as sp,re,datetime as dt,shutil
 ROOT=Path(__file__).resolve().parents[1]
 PILOT=Path(os.getenv('CRAFTPILOT_ROOT',ROOT.parent)).resolve()
 MEM=Path(os.getenv('CRAFTPILOT_INSTANCE',r'D:\H\soft\pcl2\.minecraft\versions\26.2-CraftPilot-Smart'))/'CraftPilotMemory'
@@ -11,7 +11,7 @@ def enabled():
 def checked(p):
     if p.is_symlink() or p.stat().st_size>45_000_000:raise ValueError('Unsafe file '+p.name)
     b=p.read_bytes()
-    if SECRET.search(b):raise ValueError('Check sensitive field in '+p.name)
+    if SECRET.search(gzip.decompress(b) if p.suffix=='.gz' else b):raise ValueError('Check sensitive field in '+p.name)
     return b
 def ingest():
     if not enabled():return
@@ -72,7 +72,7 @@ def sync(kind=None,folder=None):
         index={}
         for sub in ('data','docs','models','scripts'):
             for p in sorted((ROOT/sub).rglob('*')):
-                if not p.is_file() or p.suffix not in ('.py','.md','.html','.json','.jsonl','.pt','.gz'):continue
+                if not p.is_file() or p.suffix not in ('.py','.md','.html','.json','.jsonl','.pt','.gz','.cmd'):continue
                 if not p.resolve().is_relative_to(ROOT):raise ValueError('outside root')
                 b=checked(p)
                 index[p.relative_to(ROOT).as_posix()]=hashlib.sha256(b).hexdigest()
