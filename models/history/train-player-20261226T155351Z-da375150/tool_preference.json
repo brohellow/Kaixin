@@ -1,0 +1,37 @@
+{
+  "mode": "offline-only",
+  "requires": [
+    "stone_axe",
+    "stone_pickaxe"
+  ],
+  "cut": 9909,
+  "counts": {
+    "log": {
+      "stone_axe": 59
+    },
+    "rock": {
+      "stone_pickaxe": 17
+    }
+  },
+  "learned": {
+    "log": "stone_axe",
+    "rock": "stone_pickaxe"
+  },
+  "holdout": {
+    "log": {
+      "samples": 10,
+      "matches": 10
+    },
+    "rock": {
+      "samples": 100,
+      "matches": 100
+    }
+  },
+  "targets": [
+    "minecraft:andesite",
+    "minecraft:birch_log",
+    "minecraft:jungle_log",
+    "minecraft:oak_log",
+    "minecraft:stone"
+  ]
+}

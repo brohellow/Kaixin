@@ -1,0 +1,60 @@
+{
+  "topic": "自由示范",
+  "ticks": 15245,
+  "frames": 5251,
+  "windows": 5243,
+  "excluded_air": 259,
+  "tools": {
+    "events": 186,
+    "cut": 9909,
+    "train": {
+      "log": {
+        "stone_axe": 59
+      },
+      "rock": {
+        "stone_pickaxe": 17
+      }
+    },
+    "preferences": {
+      "log": "stone_axe",
+      "rock": "stone_pickaxe"
+    },
+    "holdout": {
+      "log": {
+        "samples": 10,
+        "matches": 10
+      },
+      "rock": {
+        "samples": 100,
+        "matches": 100
+      }
+    }
+  },
+  "movement": {
+    "epoch": 17,
+    "train": 1671,
+    "validation": 338,
+    "test": {
+      "samples": 793,
+      "actual_sprint": 87,
+      "tp": 66,
+      "fp": 94,
+      "fn": 21,
+      "tn": 612,
+      "accuracy": 0.855,
+      "f1": 0.5344
+    },
+    "persist": {
+      "samples": 793,
+      "actual_sprint": 87,
+      "tp": 66,
+      "fp": 23,
+      "fn": 21,
+      "tn": 683,
+      "accuracy": 0.9445,
+      "f1": 0.75
+    },
+    "horizon_ticks": 12
+  },
+  "craft_segments": 11
+}

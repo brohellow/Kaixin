@@ -1,0 +1,12 @@
+{
+  "type": "player",
+  "version": "0.7.5",
+  "archivedUTC": "2026-12-26T15:53:51.149856+00:00",
+  "tag": "train-player-20261226T155351Z-da375150",
+  "sha256": {
+    "summary.json": "4626ed390802fdb29df0cac6b99a549679781690ee0194cf0e00e328a329751a",
+    "tool_preference.json": "fd5af080925886cd2c8aa4704001de09e13618e225a6cbd3432acfa25b1b93fc",
+    "sprint_gru.pt": "0047fd6d0d25817d89133d478ed6b8535c6f5a2cdaa299b4e51853ffcabd981d",
+    "validation_loss.json": "f4844770875291beb31526bf3c28617ca0cd33fee1d5471f4e13951d5e0a34f2"
+  }
+}
