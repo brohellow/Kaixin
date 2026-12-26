@@ -1,0 +1,11 @@
+{
+  "model": "Kaixin",
+  "tag": "train-player-20261226T160807Z-818fabf3",
+  "type": "player",
+  "sha256": {
+    "sprint_gru.pt": "0047fd6d0d25817d89133d478ed6b8535c6f5a2cdaa299b4e51853ffcabd981d",
+    "summary.json": "cead9c3c1998e3527145687a20667d0191e4b96f1ce41e01bc7fe5fd8b0e91d9",
+    "tool_preference.json": "fd5af080925886cd2c8aa4704001de09e13618e225a6cbd3432acfa25b1b93fc",
+    "validation_loss.json": "f4844770875291beb31526bf3c28617ca0cd33fee1d5471f4e13951d5e0a34f2"
+  }
+}
