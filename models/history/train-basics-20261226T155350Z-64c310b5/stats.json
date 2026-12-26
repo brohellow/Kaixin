@@ -1,0 +1,26 @@
+{
+  "teacher": "qwen3:8b",
+  "epoch": 42,
+  "training_sources": {
+    "paper": 177,
+    "game": 4
+  },
+  "excluded": 54,
+  "decisions": {
+    "validation": {
+      "total": 36,
+      "compared": 36,
+      "agreement": 32
+    },
+    "test": {
+      "total": 36,
+      "compared": 36,
+      "agreement": 36
+    },
+    "probe": {
+      "total": 13,
+      "only_choice": 4,
+      "abstain": 9
+    }
+  }
+}

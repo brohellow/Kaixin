@@ -1,0 +1,11 @@
+{
+  "type": "basics",
+  "version": "0.7.5",
+  "archivedUTC": "2026-12-26T15:53:50.400275+00:00",
+  "tag": "train-basics-20261226T155350Z-64c310b5",
+  "sha256": {
+    "policy.json": "9d92eed1547c48bf9330c4a1d76823c603aaa700e51942ff997e310e6fe5ffa8",
+    "stats.json": "a5acd6fb9e2b968fb84b82ee29ae2bb2aa2a4246d086d646b13a2f8f3320aa33",
+    "loss.json": "9f06ea3bdd52875f746efa387d5dced871c7cb713d5d8584d0d884eb15aaf73b"
+  }
+}
