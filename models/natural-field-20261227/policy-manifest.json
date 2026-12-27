@@ -1,0 +1,19 @@
+{
+  "version": "natural-field-20261227",
+  "example": "pilot-sandbox-lab-natural-1798353669707969800",
+  "sha256": {
+    "opening.json": "b0986cc79a5825ee6b796fa1f60d597294cf4c1cff7b6aadb741d5ceb775eb55",
+    "upgrade.json": "259887fc6096e554b16045e19fff0f3a6e164f710bf59111e9211fe49ffbc3a5",
+    "natural_field.py": "c26d2429510ddd79e852cd606633415d743ddf4f349b1e5dd1844d51bc21b503",
+    "natural_progression.py": "3a7ac922d1178e29cecd619c3950755894b5194568892abff738dfaaaebd5bb6",
+    "field_forecast.py": "9ce877b404c45da8fa8d52af0ad337859e1fede9d9f20fd73c21775c028b5773",
+    "manifest.json": "cef0ae6d93b5b4a3aca7aa7ed1e54ee3d356a56dc7678487a63480eba79e19ba",
+    "wood.json": "1a0cae2b365d290d8fe1c25a4b3b98f125f102847cd64ac5538dcee6a90be4ca",
+    "terrain.json": "d77cc16d58e49d57bc0e935cdc0d501520fad8dba5edf2f62e6f6e6465fe1e4d",
+    "score.py": "f2cdbf0c59220a4caac937d9f729190155238642b2e64db82809604e03f3c25c",
+    "pilot.py": "484ad7545101a6b8d979960319e2e67d2f1eed5e365b1d9eea39df1409c40aa7",
+    "survival_school.py": "0e5773e10a6809a69071025d766e0354c4b6cbe795a20d5ed3146bb6053ed580",
+    "train_survival.py": "a99f88f4139d01818ba2fef883c6316f4111eb1662675ddb2660edfa38691b62"
+  },
+  "source": "previous two rankers plus experimental controller, trained forecast in shadow only"
+}

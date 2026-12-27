@@ -2,7 +2,9 @@
 
 为 Minecraft 学习基础动作选择的本地小模型。配套模组是 [方舟助手 CraftPilot](https://github.com/brohellow/CraftPilot)。两个项目独立发布，方舟可以选用其他模型。这里包含真人操作和游戏轨迹，请保持仓库私有。
 
-最新实验版 [开心生存 v3 训练报告与试用方式](models/survival-v3/README.md)
+最新实验版 [开心自然生存 2026-12-27](models/natural-field-20261227/README.md) · [本轮实测与训练报告](docs/开心-自然生存训练结果-20261227.md)
+
+原有服务仍可使用 [开心生存 v3](models/survival-v3/README.md)。新候选默认只做本地决策回放和评分。
 
 ## 从这里开始
 

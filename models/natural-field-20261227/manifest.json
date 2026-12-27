@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "version": "Kaixin natural field 2026-12-27",
+  "scope": "read-only local shadow forecast; no automatic activation",
+  "sha256": {
+    "field_forecast.py": "9ce877b404c45da8fa8d52af0ad337859e1fede9d9f20fd73c21775c028b5773",
+    "score.py": "f2cdbf0c59220a4caac937d9f729190155238642b2e64db82809604e03f3c25c",
+    "terrain.json": "d77cc16d58e49d57bc0e935cdc0d501520fad8dba5edf2f62e6f6e6465fe1e4d",
+    "wood.json": "1a0cae2b365d290d8fe1c25a4b3b98f125f102847cd64ac5538dcee6a90be4ca",
+    "查看采木评分.cmd": "cfaec0469018bf71eb00ffecd5d193594c7e88888601a19a45af9faec590a613"
+  },
+  "local_examples": [
+    "pilot-sandbox-lab-natural-1798353669707969800",
+    "pilot-sandbox-lab-natural-1798353317431514100"
+  ]
+}
